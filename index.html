@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kishore Kumar Law Associates | Legal Excellence & Advocacy</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#000000',
+                            900: '#0a0a0a',
+                            800: '#171717',
+                            700: '#262626',
+                        },
+                        gold: {
+                            400: '#f5f5f5',
+                            500: '#ffffff',
+                            600: '#d4d4d4',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-gold-500 selection:text-white">
+
+    <!-- Top Contact Bar -->
+    <div class="bg-navy-950 text-slate-300 text-xs py-2.5 border-b border-navy-800 hidden md:block">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <a href="tel:+919912565135" aria-label="Call +91 99125 65135" class="hover:text-gold-400 transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-phone text-gold-500"></i> +91 99125 65135
+                </a>
+                <a href="mailto:lakkamkishore123@gmail.com" class="hover:text-gold-400 transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-envelope text-gold-500"></i> lakkamkishore123@gmail.com
+                </a>
+                <span class="flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-gold-500"></i> Labour Adda, Sircilla, Telangana
+                </span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span class="text-slate-400">Mon – Sat: 9:30 AM – 7:30 PM</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Custom SVG Logo: KK Law Associates -->
+                <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 flex items-center justify-center shadow-md border border-gold-500/40 group-hover:border-gold-400 transition-colors">
+                        <svg viewBox="0 0 64 64" class="w-9 h-9" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="KK Law Associates Emblem">
+                            <!-- Subtle Pillar/Shield Frame -->
+                            <path d="M12 10H52V32C52 44.5 32 54 32 54C32 54 12 44.5 12 32V10Z" stroke="#ffffff" stroke-width="2.5" fill="#000000"/>
+                            <!-- Scales Top Bar Accent -->
+                            <line x1="20" y1="18" x2="44" y2="18" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="32" cy="18" r="2" fill="#ffffff"/>
+                            <!-- Monogram KK -->
+                            <text x="32" y="39" text-anchor="middle" fill="#ffffff" font-family="'Playfair Display', Georgia, serif" font-weight="700" font-size="22" letter-spacing="1">KK</text>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col leading-tight">
+                        <span class="font-serif font-bold text-lg sm:text-xl text-navy-900 tracking-tight group-hover:text-gold-600 transition-colors">
+                            KK Law Associates
+                        </span>
+                        <span class="text-[10px] sm:text-xs font-medium uppercase tracking-[0.18em] text-slate-500">
+                            Kishore Kumar Law Associates
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="#home" class="text-sm font-medium text-navy-900 hover:text-gold-600 transition-colors">Home</a>
+                    <a href="#about" class="text-sm font-medium text-slate-600 hover:text-gold-600 transition-colors">About Us</a>
+                    <a href="#practice-areas" class="text-sm font-medium text-slate-600 hover:text-gold-600 transition-colors">Practice Areas</a>
+                    <a href="#attorneys" class="text-sm font-medium text-slate-600 hover:text-gold-600 transition-colors">Our Team</a>
+                    <a href="#testimonials" class="text-sm font-medium text-slate-600 hover:text-gold-600 transition-colors">Testimonials</a>
+                    <a href="#contact" class="px-5 py-2.5 rounded-lg bg-navy-900 text-white text-sm font-semibold hover:bg-gold-600 shadow-sm hover:shadow transition-all">
+                        Book Consultation
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" type="button" class="lg:hidden p-2 rounded-lg text-navy-900 hover:bg-slate-100 focus:outline-none" aria-label="Toggle navigation menu">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 shadow-lg">
+            <div class="px-4 py-4 space-y-2">
+                <a href="#home" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-navy-900 hover:bg-slate-50">Home</a>
+                <a href="#about" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">About Us</a>
+                <a href="#practice-areas" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Practice Areas</a>
+                <a href="#attorneys" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Our Team</a>
+                <a href="#testimonials" class="mobile-link block px-4 py-3 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Testimonials</a>
+                <a href="#contact" class="mobile-link block mt-2 px-4 py-3 rounded-lg text-center bg-navy-900 text-white font-semibold hover:bg-gold-600">
+                    Book Consultation
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-navy-900 text-white overflow-hidden">
+        <!-- Subtle decorative background pattern -->
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 28px 28px;"></div>
+        <div class="absolute right-0 top-0 -mr-32 -mt-32 w-96 h-96 rounded-full bg-white/5 blur-3xl"></div>
+        <div class="absolute left-0 bottom-0 -ml-32 -mb-32 w-96 h-96 rounded-full bg-white/5 blur-3xl"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800/80 border border-gold-500/30 text-gold-400 text-xs font-semibold tracking-wider uppercase">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                        Trusted Legal Counsel &amp; Advocacy
+                    </div>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-white">
+                        <span class="block">Kishore Kumar Law Associates</span>
+                        <span class="mt-3 block font-sans text-xl sm:text-2xl lg:text-3xl tracking-[0.08em] text-gold-400">
+                            Trusted Counsel. Strategic Advocacy.
+                        </span>
+                        <span class="mt-1 block font-sans text-lg sm:text-xl lg:text-2xl tracking-[0.08em] text-white">
+                            Justice with Integrity.
+                        </span>
+                    </h1>
+                    <p class="text-lg text-slate-300 leading-relaxed max-w-2xl">
+                        Committed to safeguarding your interests with professional excellence, thoughtful legal strategy, and dedicated representation across diverse areas of law.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#contact" class="px-7 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-600 text-navy-950 font-bold text-center shadow-lg transition-all flex items-center justify-center gap-2">
+                            Schedule a Consultation <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#practice-areas" class="px-7 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-700 text-white border border-slate-600 font-semibold text-center transition-all">
+                            Explore Practice Areas
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Feature Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-navy-800/70 backdrop-blur-sm border border-gold-500/20 rounded-2xl p-4 sm:p-5 shadow-2xl space-y-5">
+                        <div class="relative h-[360px] sm:h-[400px] lg:h-[420px] overflow-hidden rounded-xl border border-gold-500/20 bg-navy-900">
+                            <img
+                                src="assets/kishore-kumar.jpg"
+                                alt="Advocate Kishore Kumar"
+                                class="absolute inset-0 h-full w-full object-cover object-[center_28%]"
+                            >
+                            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950 via-navy-950/85 to-transparent px-5 pb-5 pt-20">
+                                <p class="font-serif text-2xl font-bold text-white">Adv. Kishore Kumar</p>
+                                <p class="mt-1 text-xs font-semibold uppercase tracking-[0.18em] text-gold-400">Founder &amp; Senior Advocate</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 border-b border-navy-700 pb-5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/20 text-gold-400 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-gavel"></i>
+                            </div>
+                            <div>
+                                <h2 class="font-serif text-xl font-bold text-white">Proven Track Record</h2>
+                                <p class="text-sm text-slate-400">Committed to Excellence</p>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-5">
+                            <div class="bg-navy-900/60 p-4 rounded-xl border border-navy-700">
+                                <div class="font-serif text-3xl font-bold text-gold-400">15+</div>
+                                <div class="text-xs text-slate-300 mt-1">Years of Legal Practice</div>
+                            </div>
+                            <div class="bg-navy-900/60 p-4 rounded-xl border border-navy-700">
+                                <div class="font-serif text-3xl font-bold text-gold-400">1,200+</div>
+                                <div class="text-xs text-slate-300 mt-1">Cases Successfully Handled</div>
+                            </div>
+                            <div class="bg-navy-900/60 p-4 rounded-xl border border-navy-700">
+                                <div class="font-serif text-3xl font-bold text-gold-400">98%</div>
+                                <div class="text-xs text-slate-300 mt-1">Client Satisfaction Rate</div>
+                            </div>
+                            <div class="bg-navy-900/60 p-4 rounded-xl border border-navy-700">
+                                <div class="font-serif text-3xl font-bold text-gold-400">24/7</div>
+                                <div class="text-xs text-slate-300 mt-1">Urgent Legal Support</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div class="relative">
+                    <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-200 aspect-[4/3] bg-navy-900">
+                        <img 
+                            src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80" 
+                            alt="Law Books and Gavel representing Kishore Kumar Law Associates" 
+                            class="w-full h-full object-cover"
+                            onerror="this.src='https://placehold.co/800x600/0d1b33/e2b857?text=KK+Law+Associates'"
+                        >
+                    </div>
+                    <div class="absolute -bottom-6 -right-4 sm:right-6 bg-navy-900 text-white p-5 rounded-xl shadow-xl border border-gold-500/40 max-w-xs">
+                        <p class="font-serif italic text-gold-400 text-base">"Justice delayed is justice denied. We fight with precision and purpose."</p>
+                        <p class="text-xs text-slate-300 mt-2 font-semibold">— Adv. Kishore Kumar</p>
+                    </div>
+                </div>
+
+                <div class="space-y-6 pt-6 lg:pt-0">
+                    <span class="text-gold-600 font-bold text-xs uppercase tracking-widest">About Our Firm</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
+                        Strategic Representation Built on Trust &amp; Integrity
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Founded by <strong>Adv. Kishore Kumar</strong>, <strong>KK Law Associates</strong> is a full-service law firm representing individuals, families, and corporations before the High Court, District Courts, and specialized Tribunals.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        Our team combines thorough legal research with practical courtroom advocacy to deliver clear, actionable advice. Every client receives personalized attention, transparent communication, and relentless representation.
+                    </p>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                        <li class="flex items-center gap-3 text-slate-700 font-medium text-sm">
+                            <i class="fa-solid fa-circle-check text-gold-500"></i> High Court &amp; Tribunal Representation
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium text-sm">
+                            <i class="fa-solid fa-circle-check text-gold-500"></i> Transparent Fee Structure
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium text-sm">
+                            <i class="fa-solid fa-circle-check text-gold-500"></i> Confidential Consultations
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium text-sm">
+                            <i class="fa-solid fa-circle-check text-gold-500"></i> Swift Case Resolution Strategy
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practice Areas Section -->
+    <section id="practice-areas" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                <span class="text-gold-600 font-bold text-xs uppercase tracking-widest">Our Expertise</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">Practice Areas</h2>
+                <p class="text-slate-600">Comprehensive legal solutions tailored to safeguard your personal, property, and business interests.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-200 hover:shadow-lg hover:border-gold-400 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-5 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                        <i class="fa-solid fa-landmark"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Civil Litigation</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Representation in property disputes, injunctions, recovery suits, breach of contract, and declaratory reliefs across Civil and High Courts.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-200 hover:shadow-lg hover:border-gold-400 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-5 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Criminal Defense</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Strong defense in bail applications, anticipatory bail, quash petitions, white-collar crimes, and trial proceedings with strict confidentiality.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-200 hover:shadow-lg hover:border-gold-400 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-5 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Corporate &amp; Commercial</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Contract drafting, legal compliance, partnership disputes, mergers, arbitration, and advisory services for startups and enterprises.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-200 hover:shadow-lg hover:border-gold-400 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-5 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Real Estate &amp; Property</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Title verification, due diligence, sale deed drafting, RERA disputes, landlord-tenant matters, and land acquisition litigations.
+                    </p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-200 hover:shadow-lg hover:border-gold-400 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-5 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                        <i class="fa-solid fa-people-roof"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Family &amp; Matrimonial</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Empathetic and discreet handling of divorce proceedings, child custody, alimony, succession certificates, and will registration.
+                    </p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-200 hover:shadow-lg hover:border-gold-400 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-gold-400 flex items-center justify-center text-xl mb-5 group-hover:bg-gold-500 group-hover:text-navy-950 transition-colors">
+                        <i class="fa-solid fa-file-contract"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-navy-900 mb-2">Consumer &amp; Writs</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Filing Writ Petitions before the High Court and representing clients in State &amp; National Consumer Disputes Redressal Commissions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team / Advocates Section -->
+    <section id="attorneys" class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                <span class="text-gold-600 font-bold text-xs uppercase tracking-widest">Legal Leadership</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">Our Advocates</h2>
+                <p class="text-slate-600">Experienced legal minds dedicated to achieving the best possible outcome for your case.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Advocate 1 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="h-56 bg-navy-900 flex items-center justify-center relative">
+                        <div class="w-24 h-24 rounded-full bg-gold-500/20 border-2 border-gold-400 flex items-center justify-center text-gold-400 font-serif text-3xl font-bold">
+                            KK
+                        </div>
+                        <span class="absolute bottom-3 right-3 bg-gold-500 text-navy-950 text-[11px] font-bold px-3 py-1 rounded-full">Founder</span>
+                    </div>
+                    <div class="p-6 text-center space-y-2">
+                        <h3 class="font-serif text-xl font-bold text-navy-900">Adv. Kishore Kumar</h3>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-gold-600">Managing Partner &amp; Senior Advocate</p>
+                        <p class="text-slate-600 text-sm pt-2">
+                            18+ years specializing in Civil Litigation, Constitutional Writs, and High Court Advocacy.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Advocate 2 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="h-56 bg-navy-800 flex items-center justify-center">
+                        <div class="w-24 h-24 rounded-full bg-gold-500/20 border-2 border-gold-400 flex items-center justify-center text-gold-400 font-serif text-3xl font-bold">
+                            SR
+                        </div>
+                    </div>
+                    <div class="p-6 text-center space-y-2">
+                        <h3 class="font-serif text-xl font-bold text-navy-900">Adv. S. Reddy</h3>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-gold-600">Senior Associate — Criminal Law</p>
+                        <p class="text-slate-600 text-sm pt-2">
+                            12+ years handling criminal defense, bail matters, and economic offenses across trial and appellate courts.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Advocate 3 -->
+                <div class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="h-56 bg-navy-800 flex items-center justify-center">
+                        <div class="w-24 h-24 rounded-full bg-gold-500/20 border-2 border-gold-400 flex items-center justify-center text-gold-400 font-serif text-3xl font-bold">
+                            PM
+                        </div>
+                    </div>
+                    <div class="p-6 text-center space-y-2">
+                        <h3 class="font-serif text-xl font-bold text-navy-900">Adv. P. Menon</h3>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-gold-600">Associate Partner — Corporate &amp; Property</p>
+                        <p class="text-slate-600 text-sm pt-2">
+                            Expert in real estate due diligence, commercial contracts, RERA disputes, and arbitration proceedings.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                <span class="text-gold-400 font-bold text-xs uppercase tracking-widest">Client Feedback</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">What Our Clients Say</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+                <div class="bg-navy-800/80 rounded-2xl p-7 border border-navy-700 space-y-4">
+                    <div class="text-gold-400 text-sm flex gap-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-300 text-sm leading-relaxed italic">
+                        "KK Law Associates resolved a complex family property dispute that had dragged on for years. Adv. Kishore Kumar's clarity and courtroom preparation were outstanding."
+                    </p>
+                    <div class="pt-2 border-t border-navy-700">
+                        <div class="font-semibold text-white text-sm">Prashanth Lakkam</div>
+                        <div class="text-xs text-slate-400">Business Owner, Hyderabad</div>
+                    </div>
+                </div>
+
+                <div class="bg-navy-800/80 rounded-2xl p-7 border border-navy-700 space-y-4">
+                    <div class="text-gold-400 text-sm flex gap-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-300 text-sm leading-relaxed italic">
+                        "Their corporate advisory team helped us draft airtight vendor agreements and handle compliance smoothly. Responsive, ethical, and deeply knowledgeable."
+                    </p>
+                    <div class="pt-2 border-t border-navy-700">
+                        <div class="font-semibold text-white text-sm">Ananya Deshmukh</div>
+                        <div class="text-xs text-slate-400">Director, TechVentures India</div>
+                    </div>
+                </div>
+
+                <div class="bg-navy-800/80 rounded-2xl p-7 border border-navy-700 space-y-4">
+                    <div class="text-gold-400 text-sm flex gap-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-300 text-sm leading-relaxed italic">
+                        "I was guided step-by-step during a very stressful legal matter. The team kept everything confidential and achieved a favorable outcome promptly."
+                    </p>
+                    <div class="pt-2 border-t border-navy-700">
+                        <div class="font-semibold text-white text-sm">Venkatesh N.</div>
+                        <div class="text-xs text-slate-400">Private Client</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Consultation Section -->
+    <section id="contact" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                
+                <!-- Contact Info -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="text-gold-600 font-bold text-xs uppercase tracking-widest">Get in Touch</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 mt-2">Request a Consultation</h2>
+                        <p class="text-slate-600 mt-3 text-sm leading-relaxed">
+                            Reach out to <strong>Kishore Kumar Law Associates</strong> to discuss your legal matter in strict confidence.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-4 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-navy-900 text-sm">Office Address</h3>
+                                <p class="text-slate-600 text-sm">Labour Adda, Sircilla, Telangana</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-navy-900 text-sm">Phone</h3>
+                                <p class="text-slate-600 text-sm"><a href="tel:+919912565135" aria-label="Call +91 99125 65135" class="hover:text-gold-600 transition-colors">+91 99125 65135</a></p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-navy-900 text-sm">Email</h3>
+                                <p class="text-slate-600 text-sm">lakkamkishore123@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Consultation Form -->
+                <div class="lg:col-span-7">
+                    <form id="consultation-form" class="bg-white rounded-2xl p-6 sm:p-8 shadow-md border border-slate-200 space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="fullName" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Full Name *</label>
+                                <input type="text" id="fullName" required placeholder="Your full name" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 outline-none text-sm transition-all">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Phone Number *</label>
+                                <input type="tel" id="phone" required placeholder="+91 98XXX XXXXX" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 outline-none text-sm transition-all">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="email" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Email Address</label>
+                                <input type="email" id="email" placeholder="you@example.com" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 outline-none text-sm transition-all">
+                            </div>
+                            <div>
+                                <label for="practiceArea" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Legal Matter *</label>
+                                <select id="practiceArea" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 outline-none text-sm bg-white transition-all">
+                                    <option value="">Select Practice Area</option>
+                                    <option value="Civil Litigation">Civil Litigation</option>
+                                    <option value="Criminal Defense">Criminal Defense</option>
+                                    <option value="Corporate & Commercial">Corporate &amp; Commercial</option>
+                                    <option value="Real Estate & Property">Real Estate &amp; Property</option>
+                                    <option value="Family & Matrimonial">Family &amp; Matrimonial</option>
+                                    <option value="Consumer & Writs">Consumer &amp; Writs</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Brief Case Summary *</label>
+                            <textarea id="message" rows="4" required placeholder="Briefly describe your legal concern..." class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20 outline-none text-sm transition-all"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-3.5 rounded-xl bg-navy-900 hover:bg-gold-600 text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i> Submit Consultation Request
+                        </button>
+                        <p class="text-[11px] text-slate-500 text-center">
+                            Submitting this form does not establish an attorney-client relationship. All inquiries are kept confidential.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-950 text-slate-400 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+                <!-- Footer Brand with SVG Logo -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-navy-900 border border-gold-500/40 flex items-center justify-center">
+                            <svg viewBox="0 0 64 64" class="w-7 h-7" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 10H52V32C52 44.5 32 54 32 54C32 54 12 44.5 12 32V10Z" stroke="#ffffff" stroke-width="2.5" fill="#000000"/>
+                                <text x="32" y="39" text-anchor="middle" fill="#ffffff" font-family="'Playfair Display', Georgia, serif" font-weight="700" font-size="22">KK</text>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="font-serif font-bold text-white text-base">KK Law Associates</div>
+                            <div class="text-[10px] uppercase tracking-widest text-slate-400">Kishore Kumar Law Associates</div>
+                        </div>
+                    </div>
+                    <p class="text-xs leading-relaxed">
+                        Committed to delivering principled, strategic, and result-oriented legal representation across courts and tribunals.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-semibold text-sm mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#home" class="hover:text-gold-400 transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-gold-400 transition-colors">About Us</a></li>
+                        <li><a href="#practice-areas" class="hover:text-gold-400 transition-colors">Practice Areas</a></li>
+                        <li><a href="#attorneys" class="hover:text-gold-400 transition-colors">Our Advocates</a></li>
+                        <li><a href="#contact" class="hover:text-gold-400 transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal Note -->
+                <div>
+                    <h4 class="text-white font-semibold text-sm mb-4">Office Hours</h4>
+                    <p class="text-xs mb-2">Monday – Saturday: 9:30 AM – 7:30 PM</p>
+                    <p class="text-xs mb-4">Sunday: By Prior Appointment Only</p>
+                    <div class="flex space-x-3">
+                        <a href="#contact" class="w-8 h-8 rounded-lg bg-navy-900 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+                        <a href="https://wa.me/919912565135?text=Hello%2C%20I%20would%20like%20to%20consult%20Kishore%20Kumar%20Law%20Associates%20regarding%20a%20legal%20matter.%20Please%20contact%20me%20to%20discuss%20the%20details%20and%20consultation%20process.%20Thank%20you." target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-navy-900 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp text-sm"></i></a>
+                        <a href="mailto:lakkamkishore123@gmail.com" class="w-8 h-8 rounded-lg bg-navy-900 hover:bg-gold-500 hover:text-navy-950 flex items-center justify-center transition-colors" aria-label="Email"><i class="fa-solid fa-envelope text-sm"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-navy-800 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center text-[11px] text-slate-500 gap-2">
+                <p>&copy; 2026 Kishore Kumar Law Associates (KK Law Associates). All rights reserved.</p>
+                <p>Bar Council Disclaimer: This website is for informational purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Quick Contact Button -->
+    <a
+        href="https://wa.me/919912565135?text=Hello%2C%20I%20would%20like%20to%20consult%20Kishore%20Kumar%20Law%20Associates%20regarding%20a%20legal%20matter.%20Please%20contact%20me%20to%20discuss%20the%20details%20and%20consultation%20process.%20Thank%20you."
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contact Kishore Kumar Law Associates on WhatsApp"
+        class="fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-xl ring-4 ring-white/80 transition-transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-green-300"
+    >
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Custom Notification Modal (replaces alert()) -->
+    <div id="success-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-navy-950/70 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 text-center shadow-2xl border border-slate-200">
+            <div class="w-14 h-14 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-2xl mx-auto mb-4">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-navy-900 mb-2">Request Received</h3>
+            <p id="modal-message" class="text-slate-600 text-sm mb-6">
+                Thank you for contacting Kishore Kumar Law Associates. Our office will reach out to you shortly.
+            </p>
+            <button id="close-modal-btn" type="button" class="px-6 py-2.5 rounded-xl bg-navy-900 hover:bg-gold-600 text-white font-semibold text-sm transition-colors">
+                Close
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Consultation form submission handler with custom modal
+        const form = document.getElementById('consultation-form');
+        const modal = document.getElementById('success-modal');
+        const modalMessage = document.getElementById('modal-message');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('fullName').value.trim();
+            const area = document.getElementById('practiceArea').value;
+
+            modalMessage.textContent = `Thank you, ${name}. Your inquiry regarding ${area} has been received by Kishore Kumar Law Associates. Our team will contact you shortly.`;
+            modal.classList.remove('hidden');
+            form.reset();
+        });
+
+        closeModalBtn.addEventListener('click', () => {
+            modal.classList.add('hidden');
+        });
+
+        // Close modal when clicking outside dialog
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>

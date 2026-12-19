@@ -636,6 +636,10 @@
         const mobileLinks = document.querySelectorAll('.mobile-link');
 
         mobileMenuBtn.addEventListener('click', () => {
+            const stickyHeader = mobileMenu.closest('.sticky');
+            if (stickyHeader) {
+                mobileMenu.style.top = `${stickyHeader.getBoundingClientRect().height}px`;
+            }
             mobileMenu.classList.toggle('hidden');
         });
 

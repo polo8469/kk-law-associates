@@ -645,7 +645,7 @@
             });
         });
 
-        document.addEventListener('click', (e) => {
+        document.addEventListener('pointerdown', (e) => {
             if (!mobileMenu.classList.contains('hidden') &&
                 !mobileMenu.contains(e.target) &&
                 !mobileMenuBtn.contains(e.target)) {
@@ -653,11 +653,14 @@
             }
         });
 
-        window.addEventListener('scroll', () => {
+        const closeMobileMenu = () => {
             if (!mobileMenu.classList.contains('hidden')) {
                 mobileMenu.classList.add('hidden');
             }
-        }, { passive: true });
+        };
+
+        window.addEventListener('scroll', closeMobileMenu, { passive: true });
+        window.addEventListener('touchmove', closeMobileMenu, { passive: true });
 
         // Consultation form submission handler with custom modal
         const form = document.getElementById('consultation-form');

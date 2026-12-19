@@ -653,6 +653,12 @@
             }
         });
 
+        window.addEventListener('scroll', () => {
+            if (!mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+            }
+        }, { passive: true });
+
         // Consultation form submission handler with custom modal
         const form = document.getElementById('consultation-form');
         const modal = document.getElementById('success-modal');

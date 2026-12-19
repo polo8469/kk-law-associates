@@ -643,6 +643,13 @@
         };
 
         mobileMenuBtn.addEventListener('click', () => {
+            if (!mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+                setMobileMenuIcon(false);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                return;
+            }
+
             const stickyHeader = mobileMenu.closest('.sticky');
             if (stickyHeader) {
                 const topBar = stickyHeader.firstElementChild;

@@ -104,7 +104,7 @@
 
                 <!-- Mobile Menu Button -->
                 <button id="mobile-menu-btn" type="button" class="lg:hidden p-2 rounded-lg text-navy-900 hover:bg-slate-100 focus:outline-none" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
-                    <i id="mobile-menu-icon" class="fa-solid fa-chevron-down text-xl"></i>
+                    <i class="fa-solid fa-bars text-2xl"></i>
                 </button>
             </div>
         </div>
@@ -634,24 +634,8 @@
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         const mobileLinks = document.querySelectorAll('.mobile-link');
-        const mobileMenuIcon = document.getElementById('mobile-menu-icon');
-
-        const setMobileMenuIcon = (isOpen) => {
-            mobileMenuIcon.classList.toggle('fa-chevron-down', !isOpen);
-            mobileMenuIcon.classList.toggle('fa-chevron-up', isOpen);
-            mobileMenuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        };
 
         mobileMenuBtn.addEventListener('click', () => {
-            if (!mobileMenu.classList.contains('hidden')) {
-                mobileMenu.classList.add('hidden');
-                setMobileMenuIcon(false);
-                document.documentElement.scrollTop = 0;
-                document.body.scrollTop = 0;
-                window.scrollTo(0, 0);
-                return;
-            }
-
             const stickyHeader = mobileMenu.closest('.sticky');
             if (stickyHeader) {
                 const topBar = stickyHeader.firstElementChild;
@@ -661,13 +645,13 @@
                 mobileMenu.style.top = `${navBottom - topBarHeight}px`;
             }
             mobileMenu.classList.toggle('hidden');
-            setMobileMenuIcon(!mobileMenu.classList.contains('hidden'));
+            mobileMenuBtn.setAttribute('aria-expanded', mobileMenu.classList.contains('hidden') ? 'false' : 'true');
         });
 
         mobileLinks.forEach(link => {
             link.addEventListener('click', () => {
                 mobileMenu.classList.add('hidden');
-                setMobileMenuIcon(false);
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
             });
         });
 
@@ -676,14 +660,14 @@
                 !mobileMenu.contains(e.target) &&
                 !mobileMenuBtn.contains(e.target)) {
                 mobileMenu.classList.add('hidden');
-                setMobileMenuIcon(false);
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
             }
         });
 
         const closeMobileMenu = () => {
             if (!mobileMenu.classList.contains('hidden')) {
                 mobileMenu.classList.add('hidden');
-                setMobileMenuIcon(false);
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
             }
         };
 

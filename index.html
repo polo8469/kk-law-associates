@@ -645,6 +645,14 @@
             });
         });
 
+        document.addEventListener('click', (e) => {
+            if (!mobileMenu.classList.contains('hidden') &&
+                !mobileMenu.contains(e.target) &&
+                !mobileMenuBtn.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
         // Consultation form submission handler with custom modal
         const form = document.getElementById('consultation-form');
         const modal = document.getElementById('success-modal');

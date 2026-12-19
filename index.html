@@ -613,6 +613,16 @@
         <i class="fa-brands fa-whatsapp text-3xl"></i>
     </a>
 
+    <!-- Back to Top Button -->
+    <button
+        id="back-to-top"
+        type="button"
+        aria-label="Back to top"
+        class="fixed bottom-24 right-5 z-40 flex h-12 w-12 items-center justify-center rounded-full bg-navy-900 text-white shadow-xl ring-4 ring-white/80 opacity-0 invisible translate-y-3 pointer-events-none transition-all duration-300 hover:bg-gold-600 hover:text-navy-950 hover:-translate-y-1 focus:outline-none focus:ring-4 focus:ring-gold-400"
+    >
+        <i class="fa-solid fa-arrow-up text-lg"></i>
+    </button>
+
     <!-- Custom Notification Modal (replaces alert()) -->
     <div id="success-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-navy-950/70 backdrop-blur-sm p-4">
         <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 text-center shadow-2xl border border-slate-200">
@@ -673,6 +683,24 @@
 
         window.addEventListener('scroll', closeMobileMenu, { passive: true });
         window.addEventListener('touchmove', closeMobileMenu, { passive: true });
+
+        // Back to top button
+        const backToTopBtn = document.getElementById('back-to-top');
+
+        const updateBackToTopButton = () => {
+            const isVisible = window.scrollY > 300;
+            backToTopBtn.classList.toggle('opacity-0', !isVisible);
+            backToTopBtn.classList.toggle('invisible', !isVisible);
+            backToTopBtn.classList.toggle('translate-y-3', !isVisible);
+            backToTopBtn.classList.toggle('pointer-events-none', !isVisible);
+        };
+
+        window.addEventListener('scroll', updateBackToTopButton, { passive: true });
+        updateBackToTopButton();
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
 
         // Consultation form submission handler with custom modal
         const form = document.getElementById('consultation-form');

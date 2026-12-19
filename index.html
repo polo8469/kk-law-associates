@@ -638,7 +638,11 @@
         mobileMenuBtn.addEventListener('click', () => {
             const stickyHeader = mobileMenu.closest('.sticky');
             if (stickyHeader) {
-                mobileMenu.style.top = `${stickyHeader.getBoundingClientRect().height}px`;
+                const topBar = stickyHeader.firstElementChild;
+                const navHeader = stickyHeader.querySelector('#navbar');
+                const topBarHeight = topBar ? topBar.getBoundingClientRect().height : 0;
+                const navBottom = navHeader ? navHeader.getBoundingClientRect().bottom : stickyHeader.getBoundingClientRect().bottom;
+                mobileMenu.style.top = `${navBottom - topBarHeight}px`;
             }
             mobileMenu.classList.toggle('hidden');
         });
